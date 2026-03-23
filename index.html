@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy | WhatsApp Business Integration</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --line: #e5e7eb;
+      --accent: #0f766e;
+      --accent-soft: #ecfeff;
+      --max: 920px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: linear-gradient(180deg, #f8fafc 0%, var(--bg) 100%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    .wrap {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #134e4a 0%, #0f766e 100%);
+      color: white;
+      border-radius: 18px;
+      padding: 32px 28px;
+      box-shadow: 0 12px 30px rgba(15, 118, 110, 0.16);
+      margin-bottom: 22px;
+    }
+
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: 2rem;
+      line-height: 1.15;
+    }
+
+    .hero p {
+      margin: 0;
+      color: rgba(255,255,255,0.9);
+      max-width: 720px;
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 18px;
+      font-size: 0.95rem;
+    }
+
+    .badge {
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.2);
+      padding: 8px 12px;
+      border-radius: 999px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 28px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+    }
+
+    h2 {
+      margin-top: 0;
+      font-size: 1.35rem;
+      color: #111827;
+    }
+
+    h3 {
+      margin-top: 28px;
+      font-size: 1.02rem;
+      color: #111827;
+    }
+
+    p, li { color: var(--text); }
+
+    ul {
+      padding-left: 20px;
+      margin: 10px 0 0;
+    }
+
+    li + li { margin-top: 8px; }
+
+    .toc {
+      background: var(--accent-soft);
+      border: 1px solid #c7f9f4;
+      border-radius: 14px;
+      padding: 18px 18px 14px;
+      margin-bottom: 24px;
+    }
+
+    .toc a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .toc a:hover { text-decoration: underline; }
+
+    .note {
+      border-left: 4px solid var(--accent);
+      background: #f0fdfa;
+      padding: 14px 16px;
+      border-radius: 10px;
+      color: #134e4a;
+      margin: 18px 0;
+    }
+
+    .footer {
+      color: var(--muted);
+      font-size: 0.94rem;
+      margin-top: 22px;
+    }
+
+    code.inline {
+      background: #f3f4f6;
+      border: 1px solid #e5e7eb;
+      border-radius: 6px;
+      padding: 2px 6px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.92em;
+    }
+
+    @media (max-width: 640px) {
+      .hero { padding: 24px 20px; }
+      .card { padding: 20px; }
+      .hero h1 { font-size: 1.7rem; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <h1>Privacy Policy</h1>
+      <p>
+        This Privacy Policy explains how we collect, use, store, and protect personal information
+        when users interact with our Meta app and its WhatsApp Business integration.
+      </p>
+      <div class="meta">
+        <span class="badge">Effective date: Match 22, 2026</span>
+        <span class="badge">App name: WhatsAppAPI</span>
+        <span class="badge">Company: Terranova Exports</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="toc">
+        <strong>Contents</strong>
+        <ul>
+          <li><a href="#who-we-are">1. Who we are</a></li>
+          <li><a href="#scope">2. Scope</a></li>
+          <li><a href="#information-we-collect">3. Information we collect</a></li>
+          <li><a href="#how-we-use-information">4. How we use information</a></li>
+          <li><a href="#whatsapp-data">5. WhatsApp Business data</a></li>
+          <li><a href="#legal-basis">6. Legal basis</a></li>
+          <li><a href="#sharing">7. How we share information</a></li>
+          <li><a href="#retention">8. Data retention</a></li>
+          <li><a href="#security">9. Security measures</a></li>
+          <li><a href="#rights">10. Your rights</a></li>
+          <li><a href="#international-transfers">11. International transfers</a></li>
+          <li><a href="#children">12. Children's privacy</a></li>
+          <li><a href="#changes">13. Changes to this policy</a></li>
+          <li><a href="#contact">14. Contact us</a></li>
+        </ul>
+      </div>
+
+      <div class="note">
+        This template is a practical starting point for a Meta app connected to WhatsApp Business.
+        Replace all bracketed placeholders before publishing. For production use, have local counsel
+        review it to ensure it matches your actual data flows and jurisdiction.
+      </div>
+
+      <h2 id="who-we-are">1. Who we are</h2>
+      <p>
+        Terranova Exports ("we", "us", or "our") provides software and related services that may
+        connect to Meta platforms, including WhatsApp Business, to help businesses manage customer
+        communications, automate workflows, and operate support or sales processes.
+      </p>
+      <p>
+        If you have questions about this policy, you can contact us using the information in the
+        <a href="#contact">Contact us</a> section below.
+      </p>
+
+      <h2 id="scope">2. Scope</h2>
+      <p>
+        This Privacy Policy applies to personal information processed through:
+      </p>
+      <ul>
+        <li>our Meta app,</li>
+        <li>our website and related services, and</li>
+        <li>our integration with WhatsApp Business and related Meta products.</li>
+      </ul>
+      <p>
+        This policy does not apply to third-party services that we do not control, including Meta,
+        WhatsApp, Facebook, Instagram, cloud providers, or other integrations, each of which may
+        have its own privacy terms.
+      </p>
+
+      <h2 id="information-we-collect">3. Information we collect</h2>
+      <h3>3.1 Information you provide directly</h3>
+      <ul>
+        <li>Name, business name, email address, phone number, and account details.</li>
+        <li>Support requests, onboarding details, and communication preferences.</li>
+        <li>Billing or subscription information, if applicable.</li>
+      </ul>
+
+      <h3>3.2 Information obtained through Meta and WhatsApp Business</h3>
+      <ul>
+        <li>WhatsApp phone number identifiers and profile information available through the integration.</li>
+        <li>Message content, message metadata, timestamps, delivery/read status, and conversation context.</li>
+        <li>Business account information and settings made available through authorized permissions.</li>
+        <li>Webhook event data sent by Meta or WhatsApp Business in connection with the integration.</li>
+      </ul>
+
+      <h3>3.3 Automatically collected technical information</h3>
+      <ul>
+        <li>Log data, IP address, browser type, device information, and usage diagnostics.</li>
+        <li>Authentication events, error logs, audit logs, and API request metadata.</li>
+      </ul>
+
+      <h2 id="how-we-use-information">4. How we use information</h2>
+      <p>We use personal information to:</p>
+      <ul>
+        <li>provide, maintain, and improve our app and WhatsApp Business integration,</li>
+        <li>authenticate users and manage accounts,</li>
+        <li>send, receive, route, store, display, or process messages as instructed by our customers,</li>
+        <li>provide support, troubleshooting, and operational notifications,</li>
+        <li>monitor performance, security, and abuse prevention,</li>
+        <li>comply with legal obligations, and</li>
+        <li>enforce our terms, policies, and contractual rights.</li>
+      </ul>
+
+      <h2 id="whatsapp-data">5. WhatsApp Business data</h2>
+      <p>
+        When our customers connect WhatsApp Business to our app, we may process messages and related
+        metadata solely for the purpose of providing the requested service. We do not claim ownership
+        over our customers' message content.
+      </p>
+      <ul>
+        <li>We access only the data necessary to provide the agreed functionality.</li>
+        <li>We use permissions granted through Meta only as authorized by the customer.</li>
+        <li>We do not sell WhatsApp message content or customer contact data.</li>
+        <li>We do not use message content for advertising unless explicitly disclosed and legally permitted.</li>
+      </ul>
+      <p>
+        If you are an end user communicating with one of our customers through WhatsApp, your data may
+        be processed by that customer as an independent controller or business, and by us as a service
+        provider or processor on that customer's behalf, depending on the relationship and applicable law.
+      </p>
+
+      <h2 id="legal-basis">6. Legal basis</h2>
+      <p>
+        Where applicable, we process personal information based on one or more of the following legal
+        grounds: consent, performance of a contract, compliance with legal obligations, and our legitimate
+        interests in operating, securing, and improving our services.
+      </p>
+
+      <h2 id="sharing">7. How we share information</h2>
+      <p>We may share personal information with:</p>
+      <ul>
+        <li>Meta and WhatsApp, when required for the integration to function,</li>
+        <li>cloud hosting, infrastructure, analytics, support, and security providers,</li>
+        <li>professional advisers, auditors, and legal counsel, and</li>
+        <li>courts, regulators, or law enforcement when required by law.</li>
+      </ul>
+      <p>
+        We do not sell personal information. We share data only as needed to provide the service,
+        operate our business, or comply with law.
+      </p>
+
+      <h2 id="retention">8. Data retention</h2>
+      <p>
+        We retain personal information only for as long as reasonably necessary for the purposes described
+        in this policy, including to provide services, maintain records, resolve disputes, and comply with
+        legal obligations.
+      </p>
+      <p>
+        Unless a longer retention period is required by law or contract, we aim to delete or anonymize data
+        when it is no longer needed. You may specify your operational retention period here, for example:
+        <code class="inline">[e.g. message content retained for up to 90 days]</code>.
+      </p>
+
+      <h2 id="security">9. Security measures</h2>
+      <p>
+        We use reasonable administrative, technical, and organizational safeguards designed to protect
+        personal information against unauthorized access, disclosure, alteration, or destruction.
+        These measures may include:
+      </p>
+      <ul>
+        <li>access controls and authentication mechanisms,</li>
+        <li>encryption in transit and, where appropriate, at rest,</li>
+        <li>logging, monitoring, and incident response procedures, and</li>
+        <li>role-based access restrictions for internal personnel.</li>
+      </ul>
+      <p>
+        No method of transmission or storage is completely secure, so we cannot guarantee absolute security.
+      </p>
+
+      <h2 id="rights">10. Your rights</h2>
+      <p>
+        Depending on your location and applicable law, you may have rights to access, correct, delete,
+        restrict, object to, or port your personal information. You may also have the right to withdraw
+        consent where processing is based on consent.
+      </p>
+      <p>
+        To exercise these rights, contact us using the details below. We may need to verify your identity
+        before responding to your request.
+      </p>
+
+      <h2 id="international-transfers">11. International transfers</h2>
+      <p>
+        Our service providers and systems may operate in multiple countries. As a result, personal information
+        may be transferred to and processed in jurisdictions other than your own. Where required, we take
+        steps designed to ensure an appropriate level of protection for such transfers.
+      </p>
+
+      <h2 id="children">12. Children's privacy</h2>
+      <p>
+        Our services are not directed to children under the age required by applicable law, and we do not
+        knowingly collect personal information from children in connection with the app.
+      </p>
+
+      <h2 id="changes">13. Changes to this policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. When we do, we will update the effective date
+        at the top of this page. If changes are material, we may provide additional notice where appropriate.
+      </p>
+
+      <h2 id="contact">14. Contact us</h2>
+      <p>
+        If you have questions, requests, or complaints regarding this Privacy Policy or our data practices,
+        you can contact us at:
+      </p>
+      <ul>
+        <li><strong>Company:</strong> Terranova Export</li>
+        <li><strong>Email:</strong> rubencho176@gmail.com</li>
+        <li><strong>Website:</strong> https://www.facebook.com/profile.php?id=61579571994534</li>
+        <li><strong>Address:</strong> Cra 8 # 167D-62</li>
+      </ul>
+
+      <div class="footer">
+        <p>
+          Suggested GitHub Pages setup: save this file as <code class="inline">index.html</code> in a public
+          repository or in your <code class="inline">docs/</code> folder, then enable GitHub Pages in the
+          repository settings.
+        </p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
